@@ -1,0 +1,6 @@
+{
+  "name": "Apna Shopping Store",
+  "description": "General-purpose Indian e-commerce online shopping store with catalog, cart, checkout, Razorpay payments, PostgreSQL backend, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
